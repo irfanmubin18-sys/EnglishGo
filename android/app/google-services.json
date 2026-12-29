@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620306619310",
+    "project_id": "englishgo-136a8",
+    "storage_bucket": "englishgo-136a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620306619310:android:830fffbf347e6db4ae063f",
+        "android_client_info": {
+          "package_name": "com.example.english_learning_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChzfRYaI104hppNq637EMFAq9EiXbtOyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
